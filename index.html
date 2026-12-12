@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Bellfall · The Skyborne Vale</title>
+    <link rel="icon" href="/crest.svg" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <canvas></canvas>
+    <div id="loading">Bellfall</div>
+    <main>
+      <header>
+        <svg
+          width="48"
+          height="60"
+          viewBox="0 0 48 60"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+        >
+          <path
+            d="M24 2L29 23 24 52 19 23Z M24 9V56 M16 22L2 13 7 25 19 32 M16 28L5 22 M17 34L6 28 12 38 20 42 M32 22L46 13 41 25 29 32 M32 28L43 22 M31 34L42 28 36 38 28 42"
+          />
+          <path fill="currentColor" d="M24 16L28 24 24 33 20 24Z" />
+        </svg>
+        <div>
+          <small>BELLFALL</small>
+          <div id="place">Dawnwatch</div>
+        </div>
+      </header>
+      <div id="compass">
+        <div id="ticks"></div>
+        <b>◆</b>
+      </div>
+      <nav>
+        <button id="sound" aria-label="Enable sound" title="Sound">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9H7L12 5V19L7 15H3Z" />
+            <path id="waves" d="M16 10L21 15M21 10L16 15" />
+          </svg></button
+        ><button id="map" title="Travel (M)" aria-label="Travel">
+          <svg viewBox="0 0 24 24">
+            <path d="M2 5L9 3L15 6L22 4V19L15 21L9 18L2 20ZM9 3V18M15 6V21" />
+          </svg></button
+        ><button id="help" aria-label="Controls" title="Controls (?)">?</button>
+      </nav>
+      <div id="notice"></div>
+      <footer>
+        <span><kbd>↑ ↓ ← →</kbd> Move</span><span><kbd>Drag</kbd> Look</span
+        ><span id="gallop"><kbd>Shift</kbd> Gallop</span
+        ><button data-key="KeyF"><kbd>F</kbd> <i>Fly</i></button
+        ><button data-key="KeyE"><kbd>E</kbd> <i>Horse</i></button
+        ><button data-key="KeyG"><kbd>G</kbd> <i>Trot</i></button
+        ><button data-key="KeyR"><kbd>R</kbd> <i>Ride dragon</i></button
+        ><span id="vertical"><kbd>Space / Q</kbd> Rise / Dive</span
+        ><button data-key="KeyM"><kbd>M</kbd> Travel</button>
+      </footer>
+      <section id="touch">
+        <div id="stick"><div></div></div>
+        <aside>
+          <button data-key="KeyE"><i>Horse</i></button>
+          <button data-key="KeyG"><i>Trot</i></button>
+          <button data-key="KeyF"><i>Fly</i></button
+          ><button data-key="KeyR"><i>Ride</i></button
+          ><button data-hold="Space">↑</button
+          ><button data-hold="KeyQ">↓</button>
+        </aside>
+      </section>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Close">×</button><small>BELLFALL</small>
+      <article></article>
+    </dialog>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
